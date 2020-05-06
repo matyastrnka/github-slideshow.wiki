@@ -1,0 +1,1 @@
+Hra pro 2 (a více???) hráčů.
