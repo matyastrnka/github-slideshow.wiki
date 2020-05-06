@@ -1,1 +1,1 @@
-Hra pro 2 (a více???) hráčů.
+Hra pro 2 ([a více!!](https://github.com/matyastrnka/github-slideshow/wiki/Hr%C3%A1%C4%8Di)) hráčů.
